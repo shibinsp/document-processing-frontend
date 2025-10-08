@@ -102,23 +102,20 @@ const SearchBar: React.FC<SearchBarProps> = ({ onSearch, loading = false }) => {
               onChange={(e) => handleFilterChange('fileType', e.target.value || undefined)}
             >
               <option value="">All Types</option>
-              <option value="pdf">PDF</option>
-              <option value="doc">Word Document</option>
-              <option value="docx">Word Document (DOCX)</option>
-              <option value="jpg">JPEG Image</option>
-              <option value="png">PNG Image</option>
-              <option value="tiff">TIFF Image</option>
+              <option value="Easement">Easement</option>
+              <option value="Land Deed">Land Deed</option>
+              <option value="Lease">Lease</option>
             </select>
           </div>
 
           <div className="filter-group">
-            <label htmlFor="category">Category</label>
+            <label htmlFor="category">Fields</label>
             <select
               id="category"
               value={filters.category || ''}
               onChange={(e) => handleFilterChange('category', e.target.value || undefined)}
             >
-              <option value="">All Categories</option>
+              <option value="">All Fields</option>
               <option value="invoice">Invoice</option>
               <option value="receipt">Receipt</option>
               <option value="contract">Contract</option>

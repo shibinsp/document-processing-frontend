@@ -16,7 +16,7 @@ export const azureConfig = {
   cognitiveSearch: {
     endpoint: process.env.REACT_APP_SEARCH_ENDPOINT || '',
     apiKey: process.env.REACT_APP_SEARCH_API_KEY || '',
-    indexName: 'documents-index'
+    indexName: process.env.REACT_APP_SEARCH_INDEX_NAME || 'wwu-deeds-index'
   },
 
   // Azure AD Authentication
